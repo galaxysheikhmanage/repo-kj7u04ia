@@ -2,6 +2,8 @@ from sqlalchemy import Column, Integer, String, Float, DateTime, Text
 from datetime import datetime, timezone
 from src.models.database import Base
 
+PRODUCT_FIELDS = ("id", "name", "description", "price", "stock", "category", "created_at", "updated_at")
+
 
 class Product(Base):
     __tablename__ = "products"

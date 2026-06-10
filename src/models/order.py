@@ -2,6 +2,8 @@ from sqlalchemy import Column, Integer, Float, String, DateTime, ForeignKey
 from datetime import datetime, timezone
 from src.models.database import Base
 
+ORDER_FIELDS = ("id", "user_id", "total", "status", "shipping_address", "created_at", "updated_at")
+
 
 class Order(Base):
     __tablename__ = "orders"

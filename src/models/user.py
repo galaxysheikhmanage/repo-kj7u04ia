@@ -2,6 +2,8 @@ from sqlalchemy import Column, Integer, String, DateTime
 from datetime import datetime, timezone
 from src.models.database import Base
 
+USER_FIELDS = ("id", "name", "email", "role", "created_at", "updated_at")
+
 
 class User(Base):
     __tablename__ = "users"
